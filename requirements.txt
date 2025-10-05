@@ -1,0 +1,66 @@
+# Core Dependencies
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+click>=8.1.0
+
+# Database
+psycopg2-binary>=2.9.0
+sqlalchemy>=2.0.0
+alembic>=1.12.0
+
+# Graph Database
+neo4j>=5.14.0
+
+# Vector Store & Embeddings
+pinecone>=7.0.0
+sentence-transformers>=2.2.0
+openai>=1.0.0
+
+# Document Processing
+pypdf2>=3.0.0
+pdfplumber>=0.10.0
+python-docx>=1.0.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+markdown>=3.5.0
+
+# Scientific Paper Processing
+scholarly>=1.7.0
+arxiv>=2.0.0
+biopython>=1.81  # For PubMed
+
+# NLP & Text Processing
+spacy>=3.7.0
+nltk>=3.8.0
+transformers>=4.35.0
+
+# API Clients
+requests>=2.31.0
+aiohttp>=3.9.0
+
+# Data Processing
+pandas>=2.1.0
+numpy>=1.24.0
+tqdm>=4.66.0
+
+# Quality & Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+black>=23.11.0
+ruff>=0.1.6
+
+# Agents & Orchestration
+langchain>=0.1.0
+langchain-openai>=0.0.2
+llama-index>=0.9.0
+
+# Visualization (for notebooks)
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.18.0
+networkx>=3.2.0  # For knowledge graph viz
+
+# Utilities
+python-dateutil>=2.8.0
+pytz>=2023.3
+humanize>=4.9.0
